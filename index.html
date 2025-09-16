@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resonance 2025 - Engineering Excellence Awaits | St Aloysius University</title>
+    <meta name="description" content="Join Resonance 2025, the premier engineering fest at St Aloysius Deemed to be University. Register your PU College team for exciting competitions on October 10, 2025.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1 class="nav-logo">Resonance 2025</h1>
+                <span class="nav-subtitle">St Aloysius University</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#events" class="nav-link">Events</a>
+                <a href="#register" class="nav-link">Register</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="gear gear-1"></div>
+            <div class="gear gear-2"></div>
+            <div class="gear gear-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-text">NAAC A++ | NIRF Ranked 73</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-main">Resonance 2025</span>
+                    <span class="title-sub">Engineering Excellence Awaits</span>
+                </h1>
+                <p class="hero-description">
+                    Join the most prestigious engineering fest in South India. Seven exciting competitions, 
+                    one unforgettable experience. Open to PU Colleges across Karnataka, Kerala, Goa & Maharashtra.
+                </p>
+                <div class="countdown-container">
+                    <h3 class="countdown-title">Event Countdown</h3>
+                    <div class="countdown" id="countdown">
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="days">24</span>
+                            <span class="countdown-label">Days</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="hours">00</span>
+                            <span class="countdown-label">Hours</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="minutes">00</span>
+                            <span class="countdown-label">Minutes</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="seconds">00</span>
+                            <span class="countdown-label">Seconds</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <button class="btn btn--primary btn--lg" onclick="scrollToSection('register')">
+                        Register Now
+                    </button>
+                    <button class="btn btn--outline btn--lg" onclick="scrollToSection('events')">
+                        Explore Events
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" id="registeredTeams">0</span>
+                        <span class="stat-label">Teams Registered</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">7</span>
+                        <span class="stat-label">Competitions</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">4</span>
+                        <span class="stat-label">States Covered</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Highlights -->
+    <section class="highlights">
+        <div class="container">
+            <div class="highlight-cards">
+                <div class="highlight-card">
+                    <div class="highlight-icon">🏆</div>
+                    <h3>Premium Prizes</h3>
+                    <p>Exciting rewards and recognition for winners</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">🎓</div>
+                    <h3>Learning Experience</h3>
+                    <p>Workshops and sessions with industry experts</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">🤝</div>
+                    <h3>Networking</h3>
+                    <p>Connect with peers from across the region</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">⚡</div>
+                    <h3>Innovation Hub</h3>
+                    <p>Showcase your creativity and technical skills</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Competition Events</h2>
+                <p class="section-description">Seven thrilling competitions designed to challenge and inspire</p>
+            </div>
+            <div class="events-grid" id="eventsGrid">
+                <!-- Events will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="schedule">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Event Schedule</h2>
+                <p class="section-description">October 10, 2025 - Complete Timeline</p>
+            </div>
+            <div class="schedule-timeline" id="scheduleTimeline">
+                <!-- Schedule will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register" class="registration">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Register Your Team</h2>
+                <p class="section-description">Secure your spot in Resonance 2025</p>
+            </div>
+            
+            <div class="registration-container">
+                <div class="registration-progress">
+                    <div class="progress-step active" data-step="1">
+                        <div class="step-number">1</div>
+                        <span class="step-label">School Info</span>
+                    </div>
+                    <div class="progress-step" data-step="2">
+                        <div class="step-number">2</div>
+                        <span class="step-label">Team Details</span>
+                    </div>
+                    <div class="progress-step" data-step="3">
+                        <div class="step-number">3</div>
+                        <span class="step-label">Events</span>
+                    </div>
+                    <div class="progress-step" data-step="4">
+                        <div class="step-number">4</div>
+                        <span class="step-label">Confirmation</span>
+                    </div>
+                </div>
+
+                <form class="registration-form" id="registrationForm">
+                    <!-- Step 1: School Information -->
+                    <div class="form-step active" data-step="1">
+                        <div class="step-content">
+                            <h3>School Information</h3>
+                            <div class="form-group">
+                                <label class="form-label" for="schoolName">School/College Name *</label>
+                                <input type="text" class="form-control" id="schoolName" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="schoolState">State *</label>
+                                <select class="form-control" id="schoolState" required>
+                                    <option value="">Select State</option>
+                                    <option value="Karnataka">Karnataka</option>
+                                    <option value="Kerala">Kerala (Kasaragod, Kannur)</option>
+                                    <option value="Goa">Goa</option>
+                                    <option value="Maharashtra">Maharashtra</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="schoolDistrict">District/City *</label>
+                                <input type="text" class="form-control" id="schoolDistrict" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="coordinatorName">Coordinator Name *</label>
+                                <input type="text" class="form-control" id="coordinatorName" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="coordinatorPhone">Coordinator Phone *</label>
+                                <input type="tel" class="form-control" id="coordinatorPhone" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="coordinatorEmail">Coordinator Email *</label>
+                                <input type="email" class="form-control" id="coordinatorEmail" required>
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn btn--primary" onclick="nextStep()">Next Step</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Team Details -->
+                    <div class="form-step" data-step="2">
+                        <div class="step-content">
+                            <h3>Team Leader Information</h3>
+                            <div class="form-group">
+                                <label class="form-label" for="leaderName">Team Leader Name *</label>
+                                <input type="text" class="form-control" id="leaderName" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="leaderPhone">Team Leader Phone *</label>
+                                <input type="tel" class="form-control" id="leaderPhone" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="leaderEmail">Team Leader Email *</label>
+                                <input type="email" class="form-control" id="leaderEmail" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="leaderClass">Class/Grade *</label>
+                                <select class="form-control" id="leaderClass" required>
+                                    <option value="">Select Class</option>
+                                    <option value="11th Grade">11th Grade (1st PU)</option>
+                                    <option value="12th Grade">12th Grade (2nd PU)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn btn--outline" onclick="prevStep()">Previous</button>
+                            <button type="button" class="btn btn--primary" onclick="nextStep()">Next Step</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Event Selection -->
+                    <div class="form-step" data-step="3">
+                        <div class="step-content">
+                            <h3>Select Events</h3>
+                            <p class="step-description">Choose the competitions your team wants to participate in</p>
+                            <div class="event-selection" id="eventSelection">
+                                <!-- Event selection will be populated by JavaScript -->
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn btn--outline" onclick="prevStep()">Previous</button>
+                            <button type="button" class="btn btn--primary" onclick="nextStep()">Review & Submit</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Confirmation -->
+                    <div class="form-step" data-step="4">
+                        <div class="step-content">
+                            <h3>Registration Summary</h3>
+                            <div class="registration-summary" id="registrationSummary">
+                                <!-- Summary will be populated by JavaScript -->
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn btn--outline" onclick="prevStep()">Previous</button>
+                            <button type="submit" class="btn btn--primary">Submit Registration</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About St Aloysius Deemed to be University</h2>
+                    <p class="about-motto">"Lucet et Ardet (Shine to Enkindle)"</p>
+                    <div class="about-highlights">
+                        <div class="about-item">
+                            <strong>Established:</strong> 1880 (145+ years of academic excellence)
+                        </div>
+                        <div class="about-item">
+                            <strong>NAAC Grade:</strong> A++ with CGPA 3.67
+                        </div>
+                        <div class="about-item">
+                            <strong>NIRF Ranking:</strong> 73rd in College Category (2025)
+                        </div>
+                    </div>
+                    <p>Join us at one of India's most prestigious institutions for an unforgettable engineering experience. 
+                    Our School of Engineering continues the tradition of excellence with cutting-edge facilities and expert faculty.</p>
+                    
+                    <div class="clubs-section">
+                        <h3>Active Student Clubs</h3>
+                        <div class="clubs-list">
+                            <span class="club-tag">Innovation Club</span>
+                            <span class="club-tag">Entrepreneurship Club</span>
+                            <span class="club-tag">Coding Club</span>
+                            <span class="club-tag">IoT Club</span>
+                            <span class="club-tag">Gavel Club</span>
+                            <span class="club-tag">SDG Club</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-description">Get in touch for any queries or support</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Event Details</h3>
+                    <div class="contact-item">
+                        <strong>Date:</strong> October 10, 2025
+                    </div>
+                    <div class="contact-item">
+                        <strong>Venue:</strong> Fr L F Rasquinha Auditorium (LCRI)
+                    </div>
+                    <div class="contact-item">
+                        <strong>Location:</strong> St Aloysius Deemed to be University, Mangaluru - 575003
+                    </div>
+                </div>
+                <div class="contact-persons">
+                    <h3>Faculty Coordinators</h3>
+                    <div class="contact-person">
+                        <strong>Dr Geetha M. Pinto</strong>
+                        <span>Phone: +91 94481 05267</span>
+                    </div>
+                    <div class="contact-person">
+                        <strong>Mrs Aarathi T</strong>
+                        <span>Phone: +91 83010 79845</span>
+                    </div>
+                    
+                    <h3>Student Coordinators</h3>
+                    <div class="contact-person">
+                        <strong>Tejas Jagadeesh</strong>
+                        <span>Phone: +91 99451 33911</span>
+                    </div>
+                    <div class="contact-person">
+                        <strong>Moksha R Ullal</strong>
+                        <span>Phone: +91 63668 04691</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Resonance 2025</h3>
+                    <p>Organized by School of Engineering<br>St Aloysius Deemed to be University</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#events">Events</a>
+                    <a href="#register">Register</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 St Aloysius Deemed to be University. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Event Detail Modal -->
+    <div class="modal hidden" id="eventModal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Event Title</h2>
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="modalContent">
+                    <!-- Event details will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal hidden" id="successModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content success-modal">
+            <div class="success-icon">✅</div>
+            <h2>Registration Successful!</h2>
+            <p>Thank you for registering for Resonance 2025. You will receive a confirmation email shortly.</p>
+            <button class="btn btn--primary" onclick="closeSuccessModal()">Close</button>
+        </div>
+    </div>
+
+    <!-- Live Chat Widget -->
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-icon" onclick="toggleChat()">💬</div>
+        <div class="chat-window hidden" id="chatWindow">
+            <div class="chat-header">
+                <h4>Resonance 2025 Support</h4>
+                <button onclick="toggleChat()">×</button>
+            </div>
+            <div class="chat-body">
+                <div class="chat-message bot-message">
+                    Hi! How can I help you with Resonance 2025 registration?
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Type your message..." id="chatInput">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
